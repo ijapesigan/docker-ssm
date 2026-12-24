@@ -2,3 +2,4 @@
 # dependencies (install-github.sh, after the CRAN packages)
 
 jeksterslab/dynUtils
+jeksterslab/approxCTVAR

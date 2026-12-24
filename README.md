@@ -5,7 +5,7 @@ scripts/github.txt, or .setup/scripts/project.R instead. -->
 
 # ijapesigan/ssm
 
-Updated 2026-12-12 18:12:28 UTC.
+Updated 2026-12-24 09:19:58 UTC.
 
 <!-- badges: start -->
 [![Make Project](https://github.com/ijapesigan/docker-ssm/actions/workflows/make.yml/badge.svg)](https://github.com/ijapesigan/docker-ssm/actions/workflows/make.yml)
@@ -52,6 +52,7 @@ R packages from CRAN (`scripts/cran.txt`), with their dependencies:
 R packages from GitHub (`scripts/github.txt`), installed after CRAN:
 
 - [jeksterslab/dynUtils](https://github.com/jeksterslab/dynUtils)
+- [jeksterslab/approxCTVAR](https://github.com/jeksterslab/approxCTVAR)
 
 ## Builds
 
